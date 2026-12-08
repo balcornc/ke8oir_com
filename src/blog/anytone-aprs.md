@@ -12,10 +12,9 @@ layout: layouts/blog-post.njk
 title: "AnyTone APRS "
 date: "2026-11-25"
 summary: "Experiments in APRS with my D878UVII Plus"
-description: ""
+description: "The author catalogs using APRS via D878UVII Plus"
 tags:
   - blog
-
 ---
 
 ## Why APRS and Why the 878?

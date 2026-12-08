@@ -70,6 +70,17 @@ deploy/excludes.txt        host-managed files that deploys never touch
 test/                      unit tests + built-output checks
 ```
 
+### Current site content
+
+- **Owner:** KE8OIR (Brian), a licensed operator in Middletown, Ohio.
+- **Coverage:** Middletown, Monroe, Franklin, Carlisle, Trenton, Germantown, Hamilton, West Chester and Dayton.
+- **Repeaters:** W8BLV analog and digital repeaters, W8BLV APRS packet operations, and W8JEU/W8MUM analog/C4FM facilities.
+- **Nets:** the DIAL Radio Club weekly social net and the WC8VOA Monday Night Roundtable.
+- **Clubs:** DIAL Radio Club, WC8VOA Amateur Radio Club, and the Dayton Amateur Radio Association.
+- **Special events:** DIAL Radio Club Christmas Eve and New Year's Eve nets, each with its own special-event QSL card.
+- **Blog:** a post about APRS with an AnyTone AT-D878UVII Plus and a Road to Amateur Extra article draft.
+- **Contact:** the About page and contact buttons currently link to `https://www.qrz.com/db/KE8OIR`.
+
 ---
 
 ## 3. Everyday tasks
@@ -379,16 +390,19 @@ Notes:
 - A strict CSP is on, and HSTS is off.
 - GitHub Actions are pinned to `@v4`; I couldn't check for newer majors (Dependabot will).
 - The default social-preview image is a simple generated placeholder.
-- The coverage area is the six towns you listed (`communities` in `data/site.yaml`).
+- The coverage area is the nine communities listed in `data/site.yaml`.
+- The public About page is filled in and describes KE8OIR's operating interests, stations, clubs and volunteering.
+- The contact link points to the public KE8OIR QRZ profile.
+- Current local information includes the DIAL and WC8VOA nets, W8BLV repeaters, and DIAL, WC8VOA and Dayton-area clubs.
+- Christmas Eve and New Year's Eve net special-event pages are present.
 
 ### Things left for you to fill in
 
-- [ ] **Contact link** in `data/site.yaml` (currently `#TODO-contact-link`). Use a `mailto:` link, a form URL, or your QRZ page; no phone or home address.
-- [ ] **About page:** your story and what you operate (two `[TODO]` blocks in `src/about.njk`). Optional QRZ link in `data/site.yaml`.
-- [ ] **Replace every sample** in `data/events.yaml`, `repeaters.yaml`, `nets.yaml`, `clubs.yaml`, and **delete** `src/special-events/sample-special-event.md`. Search the project for `[TODO` and `sample: true` (the build prints counts).
-- [ ] **Confirm every repeater, net, club, time and frequency** before publishing; I deliberately invented none.
+- [ ] **Keep site-wide links current:** review `contact.url` and `links.qrz` in `data/site.yaml` when contact preferences change.
+- [ ] **Update operating details:** keep the About page and radio/antenna equipment lists current.
+- [ ] **Confirm every repeater, net, club, time and frequency** before publishing. The entries are now real-area data, but details can change.
 - [ ] **Get Started page:** I checked the Technician 2026–2030 question pool, the FCC's $35 application fee (since April 2022), the ARRL $15 exam fee, and the FRN requirement against ARRL's announcements, but fees can change, so re-confirm them. The beginner equipment price ranges and the HamStudy/HamExam links are my own general knowledge. Review the `[TODO]` notes there, and add any local exam sessions or classes you know of.
-- [ ] **Review the `communities` list** in `data/site.yaml`.
+- [ ] **Review the `communities` list** in `data/site.yaml` when the coverage area changes.
 - [ ] **Set up SSH on NameCrane** and fill in `.env` (Method A) and/or the GitHub Secrets and Variables (Method B). Confirm the SSH port.
 - [ ] **Check HTTPS (AutoSSL) covers both `ke8oir.com` and `www`** before launch.
 - [ ] Optionally replace the **social-preview image** and favicon, and pick your own accent color.
