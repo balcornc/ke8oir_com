@@ -61,4 +61,4 @@ I've had an internal argument for a few years about CW or Extra?  I'm grateful t
 
 So now I can single thread my focus toward learning to hear and send code.  I'm pretty excited about that.  Stay tuned for updates on my blog relating to CW/Morse Code.
 
-- KE8OIR
+--KE8OIR

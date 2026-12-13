@@ -57,3 +57,5 @@ Over the past couple of weeks I've plunked a magmount onto the roof of my car an
 ## Conclusion
 
 While I would consider the AnyTone D878UVII Plus complete overkill as a decicated APRS beaconing solution, since I already had one I didn't need to buy anything but a BNC adapter to match up to the antenna solutions I also already had on hand.  Make no mistake, though, this has me also researching purpose-built APRS solutions, as well as evaluating the suitability of setting up an APRS iGate here at my home.  I may end up getting into a balloon adventure someday, too! 🎈
+
+--KE8OIR
