@@ -11,7 +11,7 @@
 layout: layouts/blog-post.njk
 title: "Net Manager 2026 Year In Review"
 date: "2026-12-13"
-summary: ""
+summary: "A lookback on the past year as Net Manager for DIAL Radio Club"
 description: "A lookback on the past year as Net Manager for DIAL Radio Club"
 tags:
   - blog

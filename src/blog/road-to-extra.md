@@ -10,7 +10,7 @@
 
 layout: layouts/blog-post.njk
 title: "Road to Amateur Extra"
-date: "2026-12-13"
+date: "2026-12-08"
 summary: "A tale of study and practice to pass the Amateur Extra license exam"
 description: "The Author Describes study and practice to pass the Amateur Extra license exam"
 tags:
